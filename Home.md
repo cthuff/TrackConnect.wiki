@@ -1,4 +1,4 @@
-# NCAA-CROSS COUNTRY-Table
+# NCAA CROSS COUNTRY Table
 
 
 This program will replace the IAAF table for collegiate use and pull data from the NCAA Cross Country over the past "decade".
